@@ -1,6 +1,6 @@
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open("cache-1784672390806")
+    caches.open("cache-1795774755540")
       .then(cache => cache.add('.'))
   )
 })
